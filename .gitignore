@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyz
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+build/
+dist/
+ERP_Generations.spec
+
+# Database
+datos.db
+datos.db-journal
+backups/
+
+# OS
+Thumbs.db
+.DS_Store

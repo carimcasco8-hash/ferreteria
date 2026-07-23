@@ -1,0 +1,8 @@
+customtkinter
+Pillow
+bcrypt
+python-escpos
+openpyxl
+matplotlib
+tkcalendar
+python-barcode
